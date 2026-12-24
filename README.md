@@ -9,4 +9,5 @@ This repository is a practice repo for AICT class
 - Lab 2
 - Lab 3
 
-Hello Mr Fahad
+Hello Mr Fahad  
+Hi Mr. Faizan. How do you do?
