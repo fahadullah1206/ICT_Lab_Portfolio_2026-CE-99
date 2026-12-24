@@ -1,10 +1,10 @@
 # Practice-Repo
 This repository is a practice repo for AICT class
 
-#Main Heading
+# Main Heading
 
-##Sub Heading
+## Sub Heading
 
--Lab 1
--Lab 2
--Lab 3
+- Lab 1
+- Lab 2
+- Lab 3
