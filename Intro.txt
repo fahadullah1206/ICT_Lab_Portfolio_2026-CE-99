@@ -1,5 +1,5 @@
-My name is Fahadullah.
-I am learning Git and GitHub.
-This is my first repository.
-I am learning how version control works.
-Today I learned how to clone a GitHub repository.
+Name : Fahadullah
+Registration No : 2026-CE-99
+Session : Fall 2026
+Section : B
+Department of Computer Engineering
